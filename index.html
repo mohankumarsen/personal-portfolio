@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <nav class="navbar container">
+      <a href="#top" class="logo">Mohan<span>...</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="container hero-layout">
+        <div>
+          <p class="badge">.Net Developer</p>
+          <h1>My portfolio...</h1>
+          <p class="hero-text">
+            I create responsive portfolio, business, and product websites with strong design,
+            smooth interactions, and user-first performance.In aprogressive work load in the high manager.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Quick Profile</h3>
+          <p><strong>Name:</strong> Mohan</p>
+          <p><strong>Location:</strong> Chennai</p>
+          <p><strong>Focus:</strong> .Net ,C# ,Java</p>
+          <p><strong>Status:</strong> Open for freelance work</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>About Me</h2>
+      <p>
+        I am a self-driven web developer who enjoys turning ideas into practical digital
+        products. My goal is to build websites that not only look modern but also load
+        quickly, feel intuitive, and deliver real value for users and clients.
+      </p>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="card">HTML5 </div>
+          <div class="card">CSS Layout</div>
+          <div class="card">JavaScript DOM </div>
+          <div class="card">UI/UX</div>
+          <div class="card">GitHub</div>
+          <div class="card">.Net skills</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <p class="project-tag">Online Votinng System</p>
+          <h3>Secure blockchain voting platform</h3>
+          <p>A secure and transparent online voting system built using blockchain technology to ensure 
+            tamper-proof elections and voter integrity.</p>
+        </article>
+        <article class="project-card">
+          <p class="project-tag">Student 360</p>
+          <h3>Student management system</h3>
+          <p>An all-in-one platform to manage student records,attendence,performance and academic activities efficiently</p>
+        </article>
+        <article class="project-card">
+          <p class="project-tag">Breed classification</p>
+          <h3>Animal breed identification system </h3>
+          <p>A machine learning-based system that classify animal breed from image with high accuracy and efficiences. </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contactForm" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="enter your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+          <button type="submit" id="submitBtn">Send Message</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Msk Portfolio...
+    
+      </p>
+    </div>
+  </footer>
+
+ <script src="script.js"></script>
+</body>
+</html>
